@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "module": "ESNext", "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"], "moduleResolution": "bundler",
+    "strict": true, "skipLibCheck": true, "noEmit": true,
+    "allowArbitraryExtensions": true, "verbatimModuleSyntax": true,
+    "noUnusedLocals": true, "noUnusedParameters": true, "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pilltime · Medication &amp; Pill Reminder</title>
+    <link rel="icon" href="/pill.svg" type="image/svg+xml">
+  </head>
+  <body>
+    <div id="root">
+      <aside>
+        <div class="brand"><img src="/pill.svg" alt="" width="39">Pilltime</div>
+        <div class="nav-caption">WORKSPACE</div>
+        <nav aria-label="Workspace" id="nav"></nav>
+        <div class="privacy"><b>Classroom demo</b><p>Use fictional data only. All records stay in this browser.</p></div>
+      </aside>
+      <main>
+        <div class="top"><span id="date"></span><span id="saved"></span></div>
+        <section id="screen"></section>
+      </main>
+    </div>
+    <div id="alerts" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
