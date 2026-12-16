@@ -1,0 +1,30 @@
+<mxfile host="app.diagrams.net" scale="1" border="0">
+  <diagram name="Intake &amp; Adherence" id="uc-As">
+    <mxGraphModel dx="1246" dy="461" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="820" pageHeight="366" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="scope" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#203748;verticalAlign=top;spacingTop=15;fontColor=#203748;fontFamily=Helvetica;fontSize=16;fontStyle=1;container=1;recursiveResize=0;" value="Medication &amp; Pill Reminder App – Intake &amp; Adherence" vertex="1">
+          <mxGeometry height="335" width="595" x="208" y="16" as="geometry">
+            <mxRectangle height="50" width="490" x="208" y="16" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="add" parent="scope" style="ellipse;perimeter=ellipsePerimeter;fillColor=#F3F8FA;strokeColor=#31546B;strokeWidth=2;fontFamily=Helvetica;fontColor=#203748;fontSize=20;" value="Log medication intake" vertex="1">
+          <mxGeometry height="74" width="350" x="188" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="refill" parent="scope" style="ellipse;perimeter=ellipsePerimeter;fillColor=#F3F8FA;strokeColor=#31546B;strokeWidth=2;fontFamily=Helvetica;fontColor=#203748;fontSize=20;" value="View adherence report" vertex="1">
+          <mxGeometry height="74" width="350" x="188" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="professional" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#FFFFFF;strokeColor=#203748;strokeWidth=2;fontColor=#203748;fontSize=17;" value="Patient" vertex="1">
+          <mxGeometry height="100" width="65" x="70" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="line0" edge="1" parent="1" source="professional" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#31546B;strokeWidth=2;exitX=1;exitY=0.3333333333333333;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;exitDx=0;exitDy=0;" target="add">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="line1" edge="1" parent="1" source="professional" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#31546B;strokeWidth=2;exitX=0.451;exitY=0.323;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;exitDx=0;exitDy=0;" target="refill">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
