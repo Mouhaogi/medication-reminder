@@ -62,3 +62,50 @@ sequenceDiagram
 ```
 
 **Code** · `src/ui/prescriptionScreen.ts` handles submission in `showPrescriptions()`. `src/services/PrescriptionService.ts` implements `addPrescription()` and `list()`. See `src/domain/Medication.ts` for `getValidationError()`, the two medication subclasses for `getUnitError()`, `src/domain/Prescription.ts` for the constructor and `hasStockForNextDose()`, and `src/storage/LocalStorageRepository.ts` for `findById()` and `save()`.
+
+## As Mbaye Gueye Ndiaye — UC3 · Log medication intake
+
+**Owner** As Mbaye Gueye Ndiaye · **Actor** Patient
+
+```mermaid
+sequenceDiagram
+    actor P as Patient
+    participant UI as decisionButton: HTMLButtonElement
+    participant S as intakeService: IntakeService
+    participant X as rx: Prescription
+    participant M as medication: Medication
+    P->>UI: Select Taken or Skip
+    UI->>S: logIntake(patientId, rxId, date, time, status)
+    Note over S: Check registeredPatient(patientId) and patient.owns(rx)
+    break Missing or wrong patient
+        S-->>UI: Error
+        UI-->>P: Show refusal
+    end
+    S->>X: checkSlot(time)
+    Note over S: Validate date and check logs.findById(log.getId())
+    break Duplicate or invalid slot
+        S-->>UI: Error
+        UI-->>P: Show refusal
+    end
+    alt Taken
+        S->>X: take(time)
+        X->>X: checkSlot(time)
+        X->>M: consume(doses)
+        break Insufficient stock
+            M-->>X: Error
+            X-->>S: Error
+            S-->>UI: Error
+            UI-->>P: Stock unchanged
+        end
+        Note over S: prescriptions.save(rx)
+    else Skipped
+        Note over S: Stock stays unchanged
+    end
+    Note over S: logs.save(log) in the same write
+    S-->>UI: Return
+    UI->>S: viewAdherenceReport(patientId, date)
+    S-->>UI: Report
+    UI-->>P: Updated status and report
+```
+
+**Code** · `src/ui/intakeScreen.ts` binds the buttons in `report()`. `src/services/IntakeService.ts` contains `logIntake()` and `viewAdherenceReport()`. See `src/domain/Patient.ts` for `owns()`, `src/domain/Prescription.ts` for `checkSlot()` and `take()`, `src/domain/Medication.ts` for `consume()` and `src/domain/IntakeLog.ts` for `getId()`.

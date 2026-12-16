@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="366" viewBox="0 0 820 366" font-family="Arial, sans-serif" text-anchor="middle" fill="#203748">
+ <rect width="820" height="366" fill="#fff"/>
+ <rect x="208" y="16" width="595" height="335" stroke="#203748" stroke-width="2" fill="#fff"/>
+ <text x="505" y="52" font-weight="bold" font-size="16">Medication &amp; Pill Reminder App – Intake &amp; Adherence</text>
+ <g fill="none" stroke="#31546b" stroke-width="2"><path d="M135 170L396 146 M103 170L396 279"/>
+ <ellipse cx="571" cy="146" rx="175" ry="37" fill="#f3f8fa"/>
+ <ellipse cx="571" cy="279" rx="175" ry="37" fill="#f3f8fa"/>
+ <circle cx="103" cy="151" r="14"/><path d="M103 165V204L70 237 M103 204L136 237 M70 170H136"/></g>
+ <text x="103" y="260" font-size="17">Patient</text><text x="571" y="153" font-size="20">Log medication intake</text><text x="571" y="286" font-size="20">View adherence report</text></svg>
